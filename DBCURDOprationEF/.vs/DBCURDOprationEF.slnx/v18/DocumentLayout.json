@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Coureses\\C#\\EntityFrameWork\\src\\EntityFrameWorkC-\\DBCURDOprationEF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08C7CA18-030E-4B16-B975-D55BD5A3FB66}|DBCURDOprationEF\\DBCURDOprationEF.csproj|e:\\coureses\\c#\\entityframework\\src\\entityframeworkc-\\dbcurdoprationef\\dbcurdoprationef\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{08C7CA18-030E-4B16-B975-D55BD5A3FB66}|DBCURDOprationEF\\DBCURDOprationEF.csproj|solutionrelative:dbcurdoprationef\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C7CA18-030E-4B16-B975-D55BD5A3FB66}|DBCURDOprationEF\\DBCURDOprationEF.csproj|e:\\coureses\\c#\\entityframework\\src\\entityframeworkc-\\dbcurdoprationef\\dbcurdoprationef\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{08C7CA18-030E-4B16-B975-D55BD5A3FB66}|DBCURDOprationEF\\DBCURDOprationEF.csproj|solutionrelative:dbcurdoprationef\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Coureses\\C#\\EntityFrameWork\\src\\EntityFrameWorkC-\\DBCURDOprationEF\\DBCURDOprationEF\\appsettings.json",
+              "RelativeDocumentMoniker": "DBCURDOprationEF\\appsettings.json",
+              "ToolTip": "E:\\Coureses\\C#\\EntityFrameWork\\src\\EntityFrameWorkC-\\DBCURDOprationEF\\DBCURDOprationEF\\appsettings.json",
+              "RelativeToolTip": "DBCURDOprationEF\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T09:09:31.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\Coureses\\C#\\EntityFrameWork\\src\\EntityFrameWorkC-\\DBCURDOprationEF\\DBCURDOprationEF\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DBCURDOprationEF\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\Coureses\\C#\\EntityFrameWork\\src\\EntityFrameWorkC-\\DBCURDOprationEF\\DBCURDOprationEF\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DBCURDOprationEF\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T09:08:56.507Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
